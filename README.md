@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/shubhisingh19970/DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/shubhisingh19970/DSA/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/shubhisingh19970/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0036-valid-sudoku](https://github.com/shubhisingh19970/DSA/tree/master/0036-valid-sudoku) |
 | [3731-find-missing-elements](https://github.com/shubhisingh19970/DSA/tree/master/3731-find-missing-elements) |
 ## Math
 |  |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/shubhisingh19970/DSA/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/shubhisingh19970/DSA/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/shubhisingh19970/DSA/tree/master/0018-4sum) |
+| [0036-valid-sudoku](https://github.com/shubhisingh19970/DSA/tree/master/0036-valid-sudoku) |
 | [3731-find-missing-elements](https://github.com/shubhisingh19970/DSA/tree/master/3731-find-missing-elements) |
 ## Sorting
 |  |
@@ -66,4 +68,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/shubhisingh19970/DSA/tree/master/0011-container-with-most-water) |
+## Matrix
+|  |
+| ------- |
+| [0036-valid-sudoku](https://github.com/shubhisingh19970/DSA/tree/master/0036-valid-sudoku) |
 <!---LeetCode Topics End-->
