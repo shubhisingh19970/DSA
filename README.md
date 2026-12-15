@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0030-substring-with-concatenation-of-all-words](https://github.com/shubhisingh19970/DSA/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0036-valid-sudoku](https://github.com/shubhisingh19970/DSA/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/shubhisingh19970/DSA/tree/master/0037-sudoku-solver) |
+| [0219-contains-duplicate-ii](https://github.com/shubhisingh19970/DSA/tree/master/0219-contains-duplicate-ii) |
 | [3731-find-missing-elements](https://github.com/shubhisingh19970/DSA/tree/master/3731-find-missing-elements) |
 ## Math
 |  |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shubhisingh19970/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0036-valid-sudoku](https://github.com/shubhisingh19970/DSA/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/shubhisingh19970/DSA/tree/master/0037-sudoku-solver) |
+| [0219-contains-duplicate-ii](https://github.com/shubhisingh19970/DSA/tree/master/0219-contains-duplicate-ii) |
 | [3731-find-missing-elements](https://github.com/shubhisingh19970/DSA/tree/master/3731-find-missing-elements) |
 ## Sorting
 |  |
@@ -97,4 +99,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/shubhisingh19970/DSA/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0219-contains-duplicate-ii](https://github.com/shubhisingh19970/DSA/tree/master/0219-contains-duplicate-ii) |
 <!---LeetCode Topics End-->
