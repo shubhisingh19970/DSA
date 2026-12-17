@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0030-substring-with-concatenation-of-all-words](https://github.com/shubhisingh19970/DSA/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0036-valid-sudoku](https://github.com/shubhisingh19970/DSA/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/shubhisingh19970/DSA/tree/master/0037-sudoku-solver) |
+| [0076-minimum-window-substring](https://github.com/shubhisingh19970/DSA/tree/master/0076-minimum-window-substring) |
 | [0219-contains-duplicate-ii](https://github.com/shubhisingh19970/DSA/tree/master/0219-contains-duplicate-ii) |
 | [3731-find-missing-elements](https://github.com/shubhisingh19970/DSA/tree/master/3731-find-missing-elements) |
 ## Math
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/shubhisingh19970/DSA/tree/master/0014-longest-common-prefix) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/shubhisingh19970/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/shubhisingh19970/DSA/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0076-minimum-window-substring](https://github.com/shubhisingh19970/DSA/tree/master/0076-minimum-window-substring) |
 ## Array
 |  |
 | ------- |
@@ -101,5 +103,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/shubhisingh19970/DSA/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0076-minimum-window-substring](https://github.com/shubhisingh19970/DSA/tree/master/0076-minimum-window-substring) |
 | [0219-contains-duplicate-ii](https://github.com/shubhisingh19970/DSA/tree/master/0219-contains-duplicate-ii) |
 <!---LeetCode Topics End-->
