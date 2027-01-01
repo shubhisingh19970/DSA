@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/shubhisingh19970/DSA/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/shubhisingh19970/DSA/tree/master/0037-sudoku-solver) |
 | [0076-minimum-window-substring](https://github.com/shubhisingh19970/DSA/tree/master/0076-minimum-window-substring) |
+| [0169-majority-element](https://github.com/shubhisingh19970/DSA/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/shubhisingh19970/DSA/tree/master/0219-contains-duplicate-ii) |
 | [3731-find-missing-elements](https://github.com/shubhisingh19970/DSA/tree/master/3731-find-missing-elements) |
 ## Math
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/shubhisingh19970/DSA/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/shubhisingh19970/DSA/tree/master/0037-sudoku-solver) |
 | [0042-trapping-rain-water](https://github.com/shubhisingh19970/DSA/tree/master/0042-trapping-rain-water) |
+| [0169-majority-element](https://github.com/shubhisingh19970/DSA/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/shubhisingh19970/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/shubhisingh19970/DSA/tree/master/0219-contains-duplicate-ii) |
 | [3731-find-missing-elements](https://github.com/shubhisingh19970/DSA/tree/master/3731-find-missing-elements) |
@@ -54,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/shubhisingh19970/DSA/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/shubhisingh19970/DSA/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/shubhisingh19970/DSA/tree/master/0018-4sum) |
+| [0169-majority-element](https://github.com/shubhisingh19970/DSA/tree/master/0169-majority-element) |
 | [3731-find-missing-elements](https://github.com/shubhisingh19970/DSA/tree/master/3731-find-missing-elements) |
 ## Trie
 |  |
@@ -86,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/shubhisingh19970/DSA/tree/master/0004-median-of-two-sorted-arrays) |
+| [0169-majority-element](https://github.com/shubhisingh19970/DSA/tree/master/0169-majority-element) |
 ## Greedy
 |  |
 | ------- |
@@ -146,4 +150,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/shubhisingh19970/DSA/tree/master/0042-trapping-rain-water) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/shubhisingh19970/DSA/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/shubhisingh19970/DSA/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
